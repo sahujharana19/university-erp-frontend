@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University website design</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap');
+</style>
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesom.min.css">
+</head>
+<body>
+<section class="sub-header">
+    <nav>
+        <a href="index.html"><img src="logo.png"></a>
+        <div class="nav-links"id="navLinks">
+            <i class="fa fa-times" onclick="hideMenu()"></i>
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="course.html">COURSE</a></li>
+                <li><a href="Blog.html">BLOG</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+        </div>
+        <i class="fa fa-bars" onclick="showMenu()"></i>
+    </nav>
+    <h1>Our Certificate & Online Programs For 2026</h1>
+
+    
+</section>
+
+<!-------Blog Page Content------->
+
+<section class="blog-content">
+    <div class="row">
+    <div class="blog-left">
+        <img src="certificate.jpg">
+        <h2>Our Certificate & Online Programs For 2026</h2>
+        <p>Explore our Certificate and Online Programs for 2026 designed to help students gain industry-relevant skills and practical knowledge from anywhere. Our flexible and career-focused programs are guided by expert faculty to support learning, innovation, and professional growth.
+</p>
+<br>
+<p>Our 2026 Certificate and Online Programs offer a modern learning experience with updated curriculum, hands-on projects, and interactive sessions. These programs are designed to help students enhance their skills, boost career opportunities, and stay prepared for the evolving digital world.
+</p>
+<br>
+<p>Join our Certificate and Online Programs for 2026 to learn from experienced educators and gain valuable knowledge in trending technologies and professional fields. With flexible learning options and practical training, we help students achieve their academic and career goals successfully.
+</p>
+<br>
+<p>Our online and certification programs for 2026 are designed to provide quality education, skill development, and real-world exposure in a flexible learning environment. We focus on helping students build confidence, improve expertise, and prepare for successful careers in today’s competitive world.
+</p>
+
+<div class="comment-box">
+    <h3>Leave a Comment</h3>
+    <form class="comment-form">
+        <input type="text" placeholder="Enter Name">
+        <input type="email" placeholder="Enter Email">
+        <textarea rows="5" placeholder="Your Comment"></textarea>
+        <button type="Submit" class="hero-btn red-btn">POST COMMENT</button>
+    </form>
+
+
+
+</div>
+
+
+
+ </div>
+    <div class="blog-right">
+    <h3>Post Categories</h3>
+    <div>
+        <span>Computer Science</span>
+        <span>19</span>
+    </div>
+    <div>
+        <span>Data Science</span>
+        <span>16</span>
+    </div>
+    <div>
+        <span>Machine Learning</span>
+        <span>23</span>
+    </div>
+    <div>
+        <span>Business Analytics</span>
+        <span>25</span>
+    </div>
+    <div>
+        <span>Journalism</span>
+        <span>26</span>
+    </div>
+    </div>
+
+</section>
+
+
+
+
+
+
+
+<!---------Footer----------->
+
+<section class="footer">
+    <h4>About Us</h4>
+    <p>Empowering students through quality education, innovation, and global opportunities. Join Jharana’s University to build a brighter future and achieve academic excellence.</p>
+    <div class="icons">
+         <i class="fa fa-facebook"></i>
+         <i class="fa fa-twitter"></i>
+         <i class="fa fa-instagram"></i>
+         <i class="fa fa-Linedin"></i>
+    </div>
+
+</section>
+
+
+
+
+<!---------Javascript for toggle Menu------------->
+<script>
+    var navlinks = document.getElementById("navLinks");
+    function showMenu(){
+       navlinks.style.right = "0";  
+    }
+    function hideMenu(){
+       navlinks.style.right = "-200px";  
+    }
+</script> 
+</body>
+</html>
